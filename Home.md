@@ -58,11 +58,13 @@ for i in range(999):
         if keyboard.is_pressed(buttcombo):
             system('python')
 ```
-## SUPPORTED
+## SUPPORTED!
+
 ## Cactus WHID: WiFi HID Injector USB Rubberducky
 ![WHID BAD USB](https://raw.githubusercontent.com/jeffparkermodhd/Anti-BadUSB/master/WHID_BAD_USB.jpg)
 
 ### NOT SUPPORTED! (yet)
+
 ### Mal-duino Lite
 ![Mal-duino Lite](https://malduino.com/facebook_1/images/lite1.jpg)
 
