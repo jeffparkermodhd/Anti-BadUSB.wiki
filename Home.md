@@ -58,5 +58,3 @@ for i in range(999):
         if keyboard.is_pressed(buttcombo):
             system('python')
 ```
-## Cactus WHID: WiFi HID Injector USB Rubberducky
-![WHID BAD USB](https://raw.githubusercontent.com/jeffparkermodhd/Anti-BadUSB/master/WHID_BAD_USB.jpg)
