@@ -60,4 +60,4 @@ for i in range(999):
 ```
 
 ## Defends against these types of devices!
-![WHID BAD USB](https://imgur.com/a/jgsx7bY)
+file:///root/Downloads/WHID_BAD_USB.jpg
