@@ -1,4 +1,5 @@
 # Supported Devices
+# Cactus WHID: WiFi HID Injector USB Rubberducky
 ![WHID BAD USB](https://raw.githubusercontent.com/jeffparkermodhd/Anti-BadUSB/master/WHID_BAD_USB.jpg)
 
 ## Unsupported Devices
