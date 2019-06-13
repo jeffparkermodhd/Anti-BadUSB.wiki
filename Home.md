@@ -60,4 +60,4 @@ for i in range(999):
 ```
 
 ## Defends against these types of devices!
-[[WHID_BAD_USB.jpg]]
+![WHID BAD USB](https://raw.githubusercontent.com/jeffparkermodhd/Anti-BadUSB/master/WHID_BAD_USB.jpg)
