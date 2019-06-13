@@ -59,5 +59,11 @@ for i in range(999):
             system('python')
 ```
 
-## Defends against these types of devices!
+## Cactus WHID: WiFi HID Injector USB Rubberducky
 ![WHID BAD USB](https://raw.githubusercontent.com/jeffparkermodhd/Anti-BadUSB/master/WHID_BAD_USB.jpg)
+
+### Mal-duino Lite
+![Mal-duino Lite](https://malduino.com/facebook_1/images/lite1.jpg)
+
+### Mail-duino Elite
+![Mal-duino Elite](https://malduino.com/wiki/lib/exe/fetch.php?w=400&tok=3112ad&media=elite.png)
