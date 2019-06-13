@@ -60,4 +60,4 @@ for i in range(999):
 ```
 
 ## Defends against these types of devices!
-file:///root/Downloads/WHID_BAD_USB.jpg
+[[WHID_BAD_USB.jpg]]
